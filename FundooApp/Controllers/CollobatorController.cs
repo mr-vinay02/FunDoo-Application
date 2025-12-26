@@ -42,8 +42,7 @@ public class CollaboratorController : ControllerBase
         if (collaborator == null)
             return BadRequest("Note not found or collaborator already exists");
 
-        return CreatedAtAction(nameof(GetCollaborators),
-            new { noteId = request.NoteId }, collaborator);
+        return Ok("Succesfully Collobrated.");
     }
 
     // GET /api/collaborator/{noteId}

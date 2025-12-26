@@ -1,6 +1,6 @@
 <Solution>
   <Project Path="../BusinessLogicLayer/BusinessLogicLayer.csproj" />
   <Project Path="../Data Access Layer/Data Access Layer.csproj" />
-  <Project Path="../Model/ModelLayer.csproj" />
+  <Project Path="../Model Layer/ModelLayer.csproj" />
   <Project Path="FundooApp.csproj" />
 </Solution>

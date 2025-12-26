@@ -1,49 +1,16 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\.Net programming\\FundooApp\\",
+  "WorkspaceRootPath": "E:\\.Net programming\\FunDooApplication\\FundooApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|e:\\.net programming\\fundooapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F10273EF-E369-8608-36E2-2C6BD250F6F4}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|e:\\.net programming\\fundooapplication\\businesslogiclayer\\service\\collaboratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|e:\\.net programming\\fundooapp\\controllers\\labelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|solutionrelative:controllers\\labelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6D3956EB-68BC-3864-F56F-6DB66706E612}|..\\Data Access Layer\\Data Access Layer.csproj|e:\\.net programming\\fundooapplication\\data access layer\\repository\\collaboratorrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|e:\\.net programming\\fundooapp\\controllers\\collobatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|e:\\.net programming\\fundooapplication\\fundooapp\\controllers\\collobatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|solutionrelative:controllers\\collobatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FCDBC5F2-CACC-AE3D-667A-434FDC0D16C7}|..\\Model\\ModelLayer.csproj|e:\\.net programming\\model\\dtos\\addcollaboratorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F10273EF-E369-8608-36E2-2C6BD250F6F4}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|e:\\.net programming\\businesslogiclayer\\service\\collaboratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F10273EF-E369-8608-36E2-2C6BD250F6F4}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|e:\\.net programming\\businesslogiclayer\\interface\\icollaboratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D3956EB-68BC-3864-F56F-6DB66706E612}|..\\Data Access Layer\\Data Access Layer.csproj|e:\\.net programming\\data access layer\\repository\\collaboratorrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D3956EB-68BC-3864-F56F-6DB66706E612}|..\\Data Access Layer\\Data Access Layer.csproj|e:\\.net programming\\data access layer\\interface\\icollaboratorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D3956EB-68BC-3864-F56F-6DB66706E612}|..\\Data Access Layer\\Data Access Layer.csproj|e:\\.net programming\\data access layer\\repository\\labelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F10273EF-E369-8608-36E2-2C6BD250F6F4}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|e:\\.net programming\\businesslogiclayer\\service\\labelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|e:\\.net programming\\fundooapp\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{88AF01C0-A6D6-FAE2-B8AD-7640681E2FE1}|FundooApp.csproj|solutionrelative:controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F10273EF-E369-8608-36E2-2C6BD250F6F4}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|e:\\.net programming\\businesslogiclayer\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F10273EF-E369-8608-36E2-2C6BD250F6F4}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|e:\\.net programming\\businesslogiclayer\\interface\\ilabelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -57,171 +24,41 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AddCollaboratorRequest.cs",
-              "DocumentMoniker": "E:\\.Net programming\\Model\\DTOs\\AddCollaboratorRequest.cs",
-              "RelativeDocumentMoniker": "..\\Model\\DTOs\\AddCollaboratorRequest.cs",
-              "ToolTip": "E:\\.Net programming\\Model\\DTOs\\AddCollaboratorRequest.cs",
-              "RelativeToolTip": "..\\Model\\DTOs\\AddCollaboratorRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "CollobatorController.cs",
+              "DocumentMoniker": "E:\\.Net programming\\FunDooApplication\\FundooApp\\Controllers\\CollobatorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CollobatorController.cs",
+              "ToolTip": "E:\\.Net programming\\FunDooApplication\\FundooApp\\Controllers\\CollobatorController.cs",
+              "RelativeToolTip": "Controllers\\CollobatorController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwB8AAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T09:10:56.276Z",
+              "WhenOpened": "2025-12-26T12:23:43.776Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\.Net programming\\FundooApp\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\.Net programming\\FundooApp\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAACkAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T09:10:06.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CollobatorController.cs",
-              "DocumentMoniker": "E:\\.Net programming\\FundooApp\\Controllers\\CollobatorController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CollobatorController.cs",
-              "ToolTip": "E:\\.Net programming\\FundooApp\\Controllers\\CollobatorController.cs",
-              "RelativeToolTip": "Controllers\\CollobatorController.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAmwHMAAABWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:43:04.393Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "LabelRepository.cs",
-              "DocumentMoniker": "E:\\.Net programming\\Data Access Layer\\Repository\\LabelRepository.cs",
-              "RelativeDocumentMoniker": "..\\Data Access Layer\\Repository\\LabelRepository.cs",
-              "ToolTip": "E:\\.Net programming\\Data Access Layer\\Repository\\LabelRepository.cs",
-              "RelativeToolTip": "..\\Data Access Layer\\Repository\\LabelRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:29:36.065Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "CollaboratorService.cs",
-              "DocumentMoniker": "E:\\.Net programming\\BusinessLogicLayer\\Service\\CollaboratorService.cs",
+              "DocumentMoniker": "E:\\.Net programming\\FunDooApplication\\BusinessLogicLayer\\Service\\CollaboratorService.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Service\\CollaboratorService.cs",
-              "ToolTip": "E:\\.Net programming\\BusinessLogicLayer\\Service\\CollaboratorService.cs",
+              "ToolTip": "E:\\.Net programming\\FunDooApplication\\BusinessLogicLayer\\Service\\CollaboratorService.cs",
               "RelativeToolTip": "..\\BusinessLogicLayer\\Service\\CollaboratorService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBwAAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:15:18.979Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ICollaboratorService.cs",
-              "DocumentMoniker": "E:\\.Net programming\\BusinessLogicLayer\\Interface\\ICollaboratorService.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Interface\\ICollaboratorService.cs",
-              "ToolTip": "E:\\.Net programming\\BusinessLogicLayer\\Interface\\ICollaboratorService.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\Interface\\ICollaboratorService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA8AAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:14:50.825Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CollaboratorRepository .cs",
-              "DocumentMoniker": "E:\\.Net programming\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
-              "RelativeDocumentMoniker": "..\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
-              "ToolTip": "E:\\.Net programming\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
-              "RelativeToolTip": "..\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:03:52.099Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ICollaboratorRepository.cs",
-              "DocumentMoniker": "E:\\.Net programming\\Data Access Layer\\Interface\\ICollaboratorRepository.cs",
-              "RelativeDocumentMoniker": "..\\Data Access Layer\\Interface\\ICollaboratorRepository.cs",
-              "ToolTip": "E:\\.Net programming\\Data Access Layer\\Interface\\ICollaboratorRepository.cs",
-              "RelativeToolTip": "..\\Data Access Layer\\Interface\\ICollaboratorRepository.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:02:53.915Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "NotesController.cs",
-              "DocumentMoniker": "E:\\.Net programming\\FundooApp\\Controllers\\NotesController.cs",
-              "RelativeDocumentMoniker": "Controllers\\NotesController.cs",
-              "ToolTip": "E:\\.Net programming\\FundooApp\\Controllers\\NotesController.cs",
-              "RelativeToolTip": "Controllers\\NotesController.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCwAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:43:07.389Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "E:\\.Net programming\\BusinessLogicLayer\\Service\\UserService.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Service\\UserService.cs",
-              "ToolTip": "E:\\.Net programming\\BusinessLogicLayer\\Service\\UserService.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\Service\\UserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:36:39.371Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ILabelService.cs",
-              "DocumentMoniker": "E:\\.Net programming\\BusinessLogicLayer\\Interface\\ILabelService.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Interface\\ILabelService.cs",
-              "ToolTip": "E:\\.Net programming\\BusinessLogicLayer\\Interface\\ILabelService.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\Interface\\ILabelService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:34:57.682Z",
+              "WhenOpened": "2025-12-26T12:22:51.436Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "LabelController.cs",
-              "DocumentMoniker": "E:\\.Net programming\\FundooApp\\Controllers\\LabelController.cs",
-              "RelativeDocumentMoniker": "Controllers\\LabelController.cs",
-              "ToolTip": "E:\\.Net programming\\FundooApp\\Controllers\\LabelController.cs",
-              "RelativeToolTip": "Controllers\\LabelController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAkwMQAAABfAAAAAAAAAA==",
+              "Title": "CollaboratorRepository .cs",
+              "DocumentMoniker": "E:\\.Net programming\\FunDooApplication\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
+              "RelativeDocumentMoniker": "..\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
+              "ToolTip": "E:\\.Net programming\\FunDooApplication\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
+              "RelativeToolTip": "..\\Data Access Layer\\Repository\\CollaboratorRepository .cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:32:58.868Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "LabelService.cs",
-              "DocumentMoniker": "E:\\.Net programming\\BusinessLogicLayer\\Service\\LabelService.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Service\\LabelService.cs",
-              "ToolTip": "E:\\.Net programming\\BusinessLogicLayer\\Service\\LabelService.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\Service\\LabelService.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAYwDUAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:32:56.749Z",
+              "WhenOpened": "2025-12-26T12:22:41.591Z",
               "EditorCaption": ""
             }
           ]

@@ -15,3 +15,21 @@ E:\.Net programming\Data Access Layer\obj\Debug\net8.0\refint\Data Access Layer.
 E:\.Net programming\Data Access Layer\obj\Debug\net8.0\Data Access Layer.pdb
 E:\.Net programming\Data Access Layer\obj\Debug\net8.0\Data Access Layer.genruntimeconfig.cache
 E:\.Net programming\Data Access Layer\obj\Debug\net8.0\ref\Data Access Layer.dll
+E:\.Net programming\FunDooApplication\Data Access Layer\bin\Debug\net8.0\Data Access Layer.deps.json
+E:\.Net programming\FunDooApplication\Data Access Layer\bin\Debug\net8.0\Data Access Layer.runtimeconfig.json
+E:\.Net programming\FunDooApplication\Data Access Layer\bin\Debug\net8.0\Data Access Layer.dll
+E:\.Net programming\FunDooApplication\Data Access Layer\bin\Debug\net8.0\Data Access Layer.pdb
+E:\.Net programming\FunDooApplication\Data Access Layer\bin\Debug\net8.0\ModelLayer.dll
+E:\.Net programming\FunDooApplication\Data Access Layer\bin\Debug\net8.0\ModelLayer.pdb
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.csproj.AssemblyReference.cache
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.AssemblyInfoInputs.cache
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.AssemblyInfo.cs
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.csproj.CoreCompileInputs.cache
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.sourcelink.json
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Acc.F8789B99.Up2Date
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.dll
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\refint\Data Access Layer.dll
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.pdb
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\Data Access Layer.genruntimeconfig.cache
+E:\.Net programming\FunDooApplication\Data Access Layer\obj\Debug\net8.0\ref\Data Access Layer.dll

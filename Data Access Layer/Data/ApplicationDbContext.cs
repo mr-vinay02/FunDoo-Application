@@ -171,19 +171,16 @@ namespace Data_Access_Layer.Data
                       .OnDelete(DeleteBehavior.Cascade);
             });
 
-            // Notelabel
             modelBuilder.Entity<NoteLabel>(entity =>
             {
                 entity.HasKey(nl => new { nl.NoteId, nl.LabelId });
-
                 entity.HasOne(nl => nl.Note)
                       .WithMany(n => n.NoteLabels)
-                      .HasForeignKey(nl => nl.NoteId);
-
-                entity.HasOne(nl => nl.Label)
-                      .WithMany(l => l.NoteLabels)
-                      .HasForeignKey(nl => nl.LabelId);
+                      .HasForeignKey(nl => nl.NoteId)
+                      .OnDelete(DeleteBehavior.NoAction); 
             });
+
+
 
 
         }

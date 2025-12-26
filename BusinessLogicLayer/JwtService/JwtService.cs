@@ -14,7 +14,7 @@ namespace BusinessLogicLayer.JwtService
     public class JwtService : IJwtService
     {
 
-        private readonly IConfiguration config;
+        private readonly IConfiguration  config;
         public JwtService(IConfiguration config) {
             this.config = config;
         }

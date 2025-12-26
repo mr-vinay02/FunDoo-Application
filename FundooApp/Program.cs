@@ -31,19 +31,19 @@ builder.Services.AddScoped<IPasswordService, PasswordService>();
 // Add UserRepository service
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<INoteRepository, NoteRepository>();
+builder.Services.AddScoped<ILabelRepository, LabelRepository>();
+builder.Services.AddScoped<ICollaboratorRepository, CollaboratorRepository>();
 
 // Add UserService 
 builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddScoped<INotesService , NoteService>();
-builder.Services.AddScoped<IMailService , MailService>();
 builder.Services.AddScoped<ICollaboratorService, CollaboratorService>();
-builder.Services.AddScoped<ICollaboratorRepository, CollaboratorRepository>();
-builder.Services.AddScoped<ILabelRepository, LabelRepository>();
 builder.Services.AddScoped<ILabelService, LabelService>();
 
 // Add Jwt Service
 
 builder.Services.AddScoped<IJwtService , JwtService>();
+builder.Services.AddScoped<IMailService, MailService>();
 
 
 // JWT Authentication (keep your existing config)

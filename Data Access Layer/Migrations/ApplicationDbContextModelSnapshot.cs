@@ -68,10 +68,7 @@ namespace Data_Access_Layer.Migrations
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
 
-                    b.Property<int>("NotesId")
-                        .HasColumnType("int");
-
-                    b.Property<int>("NotesId1")
+                    b.Property<int?>("NotesId")
                         .HasColumnType("int");
 
                     b.Property<DateTime>("UpdatedAt")
@@ -84,7 +81,7 @@ namespace Data_Access_Layer.Migrations
 
                     b.HasKey("LabelId");
 
-                    b.HasIndex("NotesId1");
+                    b.HasIndex("NotesId");
 
                     b.HasIndex("UserId");
 
@@ -158,6 +155,26 @@ namespace Data_Access_Layer.Migrations
                     b.ToTable("notes");
                 });
 
+            modelBuilder.Entity("ModelLayer.Entities.NoteLabel", b =>
+                {
+                    b.Property<int>("NoteId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("LabelId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("UserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("NoteId", "LabelId");
+
+                    b.HasIndex("LabelId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("NoteLabels");
+                });
+
             modelBuilder.Entity("ModelLayer.Entities.User", b =>
                 {
                     b.Property<int>("UserId")
@@ -222,19 +239,15 @@ namespace Data_Access_Layer.Migrations
 
             modelBuilder.Entity("ModelLayer.Entities.Label", b =>
                 {
-                    b.HasOne("ModelLayer.Entities.Note", "Note")
+                    b.HasOne("ModelLayer.Entities.Note", null)
                         .WithMany("Labels")
-                        .HasForeignKey("NotesId1")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("NotesId");
 
                     b.HasOne("ModelLayer.Entities.User", "User")
                         .WithMany("Labels")
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
-
-                    b.Navigation("Note");
 
                     b.Navigation("User");
                 });
@@ -250,11 +263,41 @@ namespace Data_Access_Layer.Migrations
                     b.Navigation("User");
                 });
 
+            modelBuilder.Entity("ModelLayer.Entities.NoteLabel", b =>
+                {
+                    b.HasOne("ModelLayer.Entities.Label", "Label")
+                        .WithMany("NoteLabels")
+                        .HasForeignKey("LabelId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("ModelLayer.Entities.Note", "Note")
+                        .WithMany("NoteLabels")
+                        .HasForeignKey("NoteId")
+                        .OnDelete(DeleteBehavior.NoAction)
+                        .IsRequired();
+
+                    b.HasOne("ModelLayer.Entities.User", null)
+                        .WithMany("NoteLabels")
+                        .HasForeignKey("UserId");
+
+                    b.Navigation("Label");
+
+                    b.Navigation("Note");
+                });
+
+            modelBuilder.Entity("ModelLayer.Entities.Label", b =>
+                {
+                    b.Navigation("NoteLabels");
+                });
+
             modelBuilder.Entity("ModelLayer.Entities.Note", b =>
                 {
                     b.Navigation("Collaborators");
 
                     b.Navigation("Labels");
+
+                    b.Navigation("NoteLabels");
                 });
 
             modelBuilder.Entity("ModelLayer.Entities.User", b =>
@@ -262,6 +305,8 @@ namespace Data_Access_Layer.Migrations
                     b.Navigation("Collaborators");
 
                     b.Navigation("Labels");
+
+                    b.Navigation("NoteLabels");
 
                     b.Navigation("Notes");
                 });

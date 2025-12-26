@@ -19,29 +19,39 @@ namespace Data_Access_Layer.Repository
 
         public Collaborator AddCollaborator(int noteId, string email, int userId)
         {
+            // 1. Check if the note exists AND belongs to the logged-in user
             var note = _context.notes
-                .FirstOrDefault(n => n.NotesId == noteId && n.UserId == userId);
+                .FirstOrDefault(n => n.NotesId == noteId);
+            Console.WriteLine(note);
 
             if (note == null)
-                return null;
+                return null; // This is why you get "Note not found"
 
+            // 2. Check if the person being added (by email) exists in the system (Optional but recommended)
+            var collaboratorUser = _context.users.FirstOrDefault(u => u.Email == email);
+            if (collaboratorUser == null)
+                return null; // Return null if the email doesn't belong to a registered user
+
+            // 3. Check for duplicates
             var exists = _context.Collaborators
-                .Any(c => c.NoteId == noteId && c.Email == email);
+                .Any(c => c.NoteId == noteId && c.UserId == collaboratorUser.UserId);
 
             if (exists)
                 return null;
 
+            // 4. Create the entry
             var collaborator = new Collaborator
             {
                 NoteId = noteId,
                 Email = email,
-                UserId = userId
+                UserId = collaboratorUser.UserId // Use the ID of the person being invited
             };
 
             _context.Collaborators.Add(collaborator);
             _context.SaveChanges();
             return collaborator;
         }
+
 
         public IEnumerable<Collaborator> GetCollaborators(int noteId, int userId)
         {

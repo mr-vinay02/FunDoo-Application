@@ -1,4 +1,5 @@
 ﻿using BusinessLogicLayer.Interface;
+using Data_Access_Layer.Interface;
 using ModelLayer.Entities;
 using System;
 using System.Collections.Generic;
@@ -11,47 +12,47 @@ namespace BusinessLogicLayer.Service
     public class LabelService : ILabelService
     {
 
-        private readonly ILabelService _labelService;
+        private readonly ILabelRepository _labelRepository;
 
-        public LabelService(ILabelService labelService)
+        public LabelService(ILabelRepository labelRepository)
         {
-            _labelService = labelService;
+            _labelRepository = labelRepository;
         }
 
-        public Task<Label> CreateLabel(string name, int userId)
+        public async Task<Label> CreateLabel(string name, int userId)
         {
             // Business rules here if needed
-            return _labelService.CreateLabel(name, userId);
+            return _labelRepository.CreateLabel(name, userId);
         }
 
-        public Task<IEnumerable<Label>> GetLabels(int userId)
+        public async Task<IEnumerable<Label>> GetLabels(int userId)
         {
-            return _labelService.GetLabels(userId);
+            return  _labelRepository.GetLabels(userId);
         }
 
-        public Task<bool> UpdateLabel(int labelId, string name, int userId)
+        public async Task<bool> UpdateLabel(int labelId, string name, int userId)
         {
-            return _labelService.UpdateLabel(labelId, name, userId);
+            return _labelRepository.UpdateLabel(labelId, name, userId);
         }
 
-        public Task<bool> DeleteLabel(int labelId, int userId)
+        public async Task<bool> DeleteLabel(int labelId, int userId)
         {
-            return _labelService.DeleteLabel(labelId, userId);
+            return _labelRepository.DeleteLabel(labelId, userId);
         }
 
-        public Task<bool> AddLabelToNote(int labelId, int noteId, int userId)
+        public async Task<bool> AddLabelToNote(int labelId, int noteId, int userId)
         {
-            return _labelService.AddLabelToNote(labelId, noteId, userId);
+            return _labelRepository.AddLabelToNote(labelId, noteId, userId);
         }
 
-        public Task<bool> RemoveLabelFromNote(int labelId, int noteId, int userId)
+        public async Task<bool> RemoveLabelFromNote(int labelId, int noteId, int userId)
         {
-            return _labelService.RemoveLabelFromNote(labelId, noteId, userId);
+            return _labelRepository.RemoveLabelFromNote(labelId, noteId, userId);
         }
 
-        public Task<IEnumerable<Note>> GetNotesByLabel(int labelId, int userId)
+        public async Task<IEnumerable<Note>> GetNotesByLabel(int labelId, int userId)
         {
-            return _labelService.GetNotesByLabel(labelId, userId);
+            return _labelRepository.GetNotesByLabel(labelId, userId);
         }
     }
 }

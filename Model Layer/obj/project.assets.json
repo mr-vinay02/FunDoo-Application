@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\.Net programming\\Model Layer\\Model Layer.csproj",
-      "projectName": "Model Layer",
-      "projectPath": "E:\\.Net programming\\Model Layer\\Model Layer.csproj",
+      "projectUniqueName": "E:\\.Net programming\\FunDooApplication\\Model Layer\\ModelLayer.csproj",
+      "projectName": "ModelLayer",
+      "projectPath": "E:\\.Net programming\\FunDooApplication\\Model Layer\\ModelLayer.csproj",
       "packagesPath": "C:\\Users\\sujatha\\.nuget\\packages\\",
-      "outputPath": "E:\\.Net programming\\Model Layer\\obj\\",
+      "outputPath": "E:\\.Net programming\\FunDooApplication\\Model Layer\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

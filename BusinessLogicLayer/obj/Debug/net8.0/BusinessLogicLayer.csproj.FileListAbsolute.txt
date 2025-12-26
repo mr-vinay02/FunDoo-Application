@@ -15,3 +15,21 @@ E:\.Net programming\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.dll
 E:\.Net programming\BusinessLogicLayer\obj\Debug\net8.0\refint\BusinessLogicLayer.dll
 E:\.Net programming\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.pdb
 E:\.Net programming\BusinessLogicLayer\obj\Debug\net8.0\ref\BusinessLogicLayer.dll
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\bin\Debug\net8.0\BusinessLogicLayer.deps.json
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\bin\Debug\net8.0\BusinessLogicLayer.dll
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\bin\Debug\net8.0\BusinessLogicLayer.pdb
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\bin\Debug\net8.0\Data Access Layer.dll
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\bin\Debug\net8.0\ModelLayer.dll
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\bin\Debug\net8.0\Data Access Layer.pdb
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\bin\Debug\net8.0\ModelLayer.pdb
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.csproj.AssemblyReference.cache
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.AssemblyInfoInputs.cache
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.AssemblyInfo.cs
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.csproj.CoreCompileInputs.cache
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.sourcelink.json
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\Business.450209FB.Up2Date
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.dll
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\refint\BusinessLogicLayer.dll
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.pdb
+E:\.Net programming\FunDooApplication\BusinessLogicLayer\obj\Debug\net8.0\ref\BusinessLogicLayer.dll

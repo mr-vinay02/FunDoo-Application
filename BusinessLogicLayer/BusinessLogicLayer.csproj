@@ -15,6 +15,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Data Access Layer\Data Access Layer.csproj" />
+    <ProjectReference Include="..\Model Layer\ModelLayer.csproj" />
   </ItemGroup>
 
 </Project>

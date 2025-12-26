@@ -1,4 +1,4 @@
-﻿namespace Model_Layer
+﻿namespace Model
 {
     public class Class1
     {

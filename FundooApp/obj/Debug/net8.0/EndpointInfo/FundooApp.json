@@ -1001,15 +1001,8 @@
             "type": "integer",
             "format": "int32"
           },
-          "notesId": {
-            "type": "integer",
-            "format": "int32"
-          },
           "user": {
             "$ref": "#/components/schemas/User"
-          },
-          "note": {
-            "$ref": "#/components/schemas/Note"
           },
           "noteLabels": {
             "type": "array",
