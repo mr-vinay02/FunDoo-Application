@@ -1,0 +1,6 @@
+@FundooApp_HostAddress = http://localhost:5197
+
+GET {{FundooApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

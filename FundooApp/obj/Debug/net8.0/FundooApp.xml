@@ -1,0 +1,189 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FundooApp</name>
+    </assembly>
+    <members>
+        <member name="M:CollaboratorController.AddCollaborator(ModelLayer.DTOs.AddCollaboratorRequest)">
+            <summary>
+            Adds a collaborator to the specified note using the provided email address.
+            </summary>
+            <remarks>This action requires authentication. The collaborator will be associated with the note
+            identified by the provided note ID. If the collaborator already exists for the note or the note does not exist,
+            the request will fail.</remarks>
+            <param name="request">An object containing the note identifier and the email address of the collaborator to add. The note must exist,
+            and the email must not already be associated with an existing collaborator for the note.</param>
+            <returns>An ActionResult containing the newly created Collaborator if successful; otherwise, a BadRequest result if the
+            note is not found or the collaborator already exists.</returns>
+        </member>
+        <member name="M:CollaboratorController.GetCollaborators(System.Int32)">
+            <summary>
+            Retrieves the list of collaborators associated with the specified note.
+            </summary>
+            <remarks>Only collaborators accessible to the current user are returned. The caller must have
+            permission to view the specified note.</remarks>
+            <param name="noteId">The unique identifier of the note for which to retrieve collaborators.</param>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.ActionResult`1"/> containing a collection of <see cref="T:ModelLayer.Entities.Collaborator"/> objects for the specified
+            note. Returns an empty collection if the note has no collaborators.</returns>
+        </member>
+        <member name="M:CollaboratorController.RemoveCollaborator(System.Int32)">
+            <summary>
+            Removes the specified collaborator from the current user's account.
+            </summary>
+            <param name="collaboratorId">The unique identifier of the collaborator to remove. Must be a valid collaborator ID associated with the current
+            user.</param>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.IActionResult"/> indicating the result of the operation. Returns <see cref="T:Microsoft.AspNetCore.Mvc.NoContentResult"/> if
+            the collaborator was successfully removed; otherwise, returns <see cref="T:Microsoft.AspNetCore.Mvc.NotFoundResult"/> if the collaborator
+            does not exist for the current user.</returns>
+        </member>
+        <member name="M:CollaboratorController.RemoveCollaboratorByEmail(System.Int32,System.String)">
+            <summary>
+            Removes a collaborator from the specified note using the collaborator's email address.
+            </summary>
+            <remarks>This action requires the caller to be authorized to modify the specified note. The operation
+            is idempotent; attempting to remove a non-existent collaborator will result in a Not Found response.</remarks>
+            <param name="noteId">The unique identifier of the note from which the collaborator will be removed.</param>
+            <param name="email">The email address of the collaborator to remove from the note. Cannot be null or empty.</param>
+            <returns>An HTTP 204 No Content response if the collaborator was successfully removed; otherwise, an HTTP 404 Not Found
+            response if no collaborator matching the specified note and email was found.</returns>
+        </member>
+        <member name="M:CollaboratorController.GetSharedNotes">
+            <summary>
+            Retrieves the collection of notes that have been shared with the current user.
+            </summary>
+            <remarks>This endpoint requires authentication. The returned notes are those explicitly shared with
+            the authenticated user by other collaborators.</remarks>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.ActionResult`1"/> containing an enumerable collection of <see cref="T:ModelLayer.Entities.Note"/> objects shared with
+            the user. Returns an empty collection if no notes are shared.</returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.CreateLabel(System.String)">
+            <summary>
+            Create a Label
+            </summary>
+            <param name="name"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.GetLabels">
+            <summary>
+            Get all the  Labels
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.GetLabel(System.Int32)">
+            <summary>
+            Get a Label by Id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.UpdateLabel(System.Int32,System.String)">
+            <summary>
+            Updates the label associated with the specified note for the current user.  
+            </summary>
+            <param name="noteId">The unique identifier of the note whose label is to be updated.</param>
+            <param name="label">The new label to assign to the note. Cannot be null.</param>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.IActionResult"/> indicating the result of the operation. Returns <see cref="T:Microsoft.AspNetCore.Mvc.OkResult"/> if the
+            label was updated successfully; <see cref="T:Microsoft.AspNetCore.Mvc.NotFoundResult"/> if the note does not exist; or <see
+            cref="T:Microsoft.AspNetCore.Mvc.UnauthorizedResult"/> if the user is not authenticated.</returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.DeleteLabel(System.Int32)">
+            <summary>
+            Deletes the label with the specified identifier for the authenticated user.
+            </summary>
+            <param name="id">The unique identifier of the label to delete.</param>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.IActionResult"/> indicating the result of the delete operation. Returns <see cref="T:Microsoft.AspNetCore.Mvc.OkResult"/>
+            if the label was deleted successfully, <see cref="T:Microsoft.AspNetCore.Mvc.NotFoundResult"/> if the label does not exist, or <see
+            cref="T:Microsoft.AspNetCore.Mvc.UnauthorizedResult"/> if the user is not authenticated.</returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.AddLabelToNote(System.Int32,System.Int32)">
+            <summary> 
+              Add LAbel TO Note
+            </summary>
+            <param name="labelId"></param>
+            <param name="noteId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.RemoveLabelFromNote(System.Int32,System.Int32)">
+            <summary>
+            Removes the association between a label and a note for the authenticated user.
+            </summary>
+            <remarks>Sends an email notification to the user when the label is successfully removed from
+            the note. This action requires the user to be authenticated.</remarks>
+            <param name="labelId">The unique identifier of the label to be removed from the note.</param>
+            <param name="noteId">The unique identifier of the note from which the label will be removed.</param>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.IActionResult"/> indicating the result of the operation. Returns <see
+            cref="T:Microsoft.AspNetCore.Mvc.UnauthorizedResult"/> if the user is not authenticated, <see cref="T:Microsoft.AspNetCore.Mvc.NotFoundResult"/> if the label-note
+            link does not exist, or <see cref="T:Microsoft.AspNetCore.Mvc.NoContentResult"/> if the association is successfully removed.</returns>
+        </member>
+        <member name="M:FundooApp.Controllers.LabelController.GetNotesByLabel(System.Int32)">
+            <summary>
+            Retrieves all notes associated with the specified label for the authenticated user.
+            </summary>
+            <param name="labelId">The unique identifier of the label whose notes are to be retrieved.</param>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.ActionResult`1"/> containing a collection of notes linked to the specified label. Returns
+            <see langword="Unauthorized"/> if the user is not authenticated.</returns>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.GetAllNotes">
+            <summary>
+            Gets all notes for the current user.
+            </summary>
+            <returns>List of notes.</returns>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.GetNoteById(System.Int32)">
+            <summary>
+            get note by id
+            </summary>
+            <param name="noteId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.CreateNote(ModelLayer.DTOs.NotesDto.CreateNoteRequest)">
+            <summary>
+            Creates a new note for the authenticated user.
+            </summary>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.UpdateNote(System.Int32,ModelLayer.DTOs.NotesDto.UpdateNoteRequest)">
+            <summary>
+            Update the Note by the Id
+            </summary>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.Delete(System.Int32)">
+            <summary>
+            Delete Note by the Id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.ArchiveNote(System.Int32)">
+            <summary>
+            Archives the specified note for the authenticated user.
+            </summary>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.UnarchiveNote(System.Int32)">
+            <summary>
+            Unarchives the specified note for the currently authenticated user.
+            </summary>
+        </member>
+        <member name="M:FundooApp.Controllers.NotesController.TogglePinNote(System.Int32)">
+            <summary>
+            Toggles the pinned status of the specified note for the currently authenticated user.
+            </summary>
+            <remarks>The user must be authenticated to toggle the pin status. The operation is performed
+            for the user associated with the current authentication context.</remarks>
+            <param name="noteId">The unique identifier of the note to pin or unpin.</param>
+            <returns>An HTTP 200 response if the pin status was toggled successfully; HTTP 401 if the user is not authenticated;
+            or HTTP 404 if the note does not exist.</returns>
+        </member>
+        <member name="M:FundooApp.Controllers.UserController.LoginUser(ModelLayer.DTOs.Login.LoginRequest)">
+            <summary>
+            User Login
+            </summary>
+            <param name="user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FundooApp.Controllers.UserController.RegisterUser(ModelLayer.DTOs.Register.RegisterDTO)">
+            <summary>
+            Registers a new user with the provided registration details.
+            </summary>
+        </member>
+    </members>
+</doc>
