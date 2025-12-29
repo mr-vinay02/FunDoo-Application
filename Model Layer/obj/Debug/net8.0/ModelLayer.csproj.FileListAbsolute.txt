@@ -1,0 +1,23 @@
+E:\.Net programming\Model\bin\Debug\net8.0\ModelLayer.deps.json
+E:\.Net programming\Model\bin\Debug\net8.0\ModelLayer.dll
+E:\.Net programming\Model\bin\Debug\net8.0\ModelLayer.pdb
+E:\.Net programming\Model\obj\Debug\net8.0\ModelLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net programming\Model\obj\Debug\net8.0\ModelLayer.AssemblyInfoInputs.cache
+E:\.Net programming\Model\obj\Debug\net8.0\ModelLayer.AssemblyInfo.cs
+E:\.Net programming\Model\obj\Debug\net8.0\ModelLayer.csproj.CoreCompileInputs.cache
+E:\.Net programming\Model\obj\Debug\net8.0\ModelLayer.dll
+E:\.Net programming\Model\obj\Debug\net8.0\refint\ModelLayer.dll
+E:\.Net programming\Model\obj\Debug\net8.0\ModelLayer.pdb
+E:\.Net programming\Model\obj\Debug\net8.0\ref\ModelLayer.dll
+E:\.Net programming\FunDooApplication\Model Layer\bin\Debug\net8.0\ModelLayer.deps.json
+E:\.Net programming\FunDooApplication\Model Layer\bin\Debug\net8.0\ModelLayer.dll
+E:\.Net programming\FunDooApplication\Model Layer\bin\Debug\net8.0\ModelLayer.pdb
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ModelLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ModelLayer.AssemblyInfoInputs.cache
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ModelLayer.AssemblyInfo.cs
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ModelLayer.csproj.CoreCompileInputs.cache
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ModelLayer.sourcelink.json
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ModelLayer.dll
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\refint\ModelLayer.dll
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ModelLayer.pdb
+E:\.Net programming\FunDooApplication\Model Layer\obj\Debug\net8.0\ref\ModelLayer.dll

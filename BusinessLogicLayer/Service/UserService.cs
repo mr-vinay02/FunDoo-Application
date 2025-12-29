@@ -4,6 +4,7 @@ using BusinessLogicLayer.JwtService;
 using BusinessLogicLayer.Password;
 using Data_Access_Layer.Data;
 using Data_Access_Layer.Interface;
+using Microsoft.Extensions.Options;
 using ModelLayer.DTOs.Login;
 using ModelLayer.DTOs.Register;
 using ModelLayer.Entities;
@@ -63,6 +64,30 @@ namespace BusinessLogicLayer.Service
             userRepository.addUser(user);
 
             return mapper.Map<UserResponse>(user);
+        }
+
+        public string ForgetPassword(ForgotPasswordRequest request)
+        {
+            var user = context.users.FirstOrDefault(u => u.Email == request.Email);
+
+            if (user == null)
+                return "If email exists, reset link will be sent";
+
+            return jwtService.GenerateToken(user.UserId , user.Email); 
+        }
+
+        
+
+        public bool ResetPassword(ResetPasswordRequest request, int userId)
+        {
+            var user = context.users.FirstOrDefault(user => user.UserId == userId);
+
+            if (user == null)
+                return false;
+
+            user.Password = passwordService.HashPassword(request.NewPassword);
+            
+            return true;    
         }
     }
 }

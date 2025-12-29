@@ -8,6 +8,8 @@ namespace BusinessLogicLayer.JwtService
 {
     public interface IJwtService
     {
-        string GenerateToken(int userId, string email);
+        public string GenerateToken(int userId, string email);
+
+        public bool ValidateJwtToken(string token);
     }
 }

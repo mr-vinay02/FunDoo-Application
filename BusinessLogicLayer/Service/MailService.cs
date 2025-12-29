@@ -1,4 +1,4 @@
-﻿using BusinessLogicLayer.Interface;
+﻿using ModelLayer.DTOs;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Identity.Client.Platforms.Features.DesktopOs.Kerberos;
 using System;
@@ -8,6 +8,8 @@ using System.Net;
 using System.Net.Mail;
 using System.Text;
 using System.Threading.Tasks;
+using BusinessLogicLayer.Interface;
+using ModelLayer.DTOs.Register;
 
 namespace BusinessLogicLayer.Service
 {
@@ -21,7 +23,7 @@ namespace BusinessLogicLayer.Service
             this.config = config;
         }
 
-        public void Send(string to, string subject, string body)
+        public void Send(EmailEntity model)
         {
             var smtpServer = config["Email:SmtpServer"];
             var smtpPort = int.Parse(config["Email:SmtpPort"]);
@@ -44,11 +46,11 @@ namespace BusinessLogicLayer.Service
             using var message = new MailMessage
             {
                 From = new MailAddress(senderEmail, senderName),
-                Subject = subject,
-                Body = body,
+                Subject = model.Subject, // FIX: Added .Subject
+                Body = model.Body,       // FIX: Added model.Body
                 IsBodyHtml = true
             };
-            message.To.Add(to);
+            message.To.Add(model.To);    // FIX: Added .To
 
             smtpClient.Send(message);
 

@@ -2,6 +2,8 @@ using BusinessLogicLayer.Interface;
 using BusinessLogicLayer.JwtService;
 using BusinessLogicLayer.Mapping;
 using BusinessLogicLayer.Password;
+using BusinessLogicLayer.RabbitMQService;
+using BusinessLogicLayer.RabbitMQService.BusinessLogicLayer.RabbitMQService;
 using BusinessLogicLayer.Service;
 using Data_Access_Layer.Data;
 using Data_Access_Layer.Interface;
@@ -27,6 +29,12 @@ builder.Services.AddAutoMapper(typeof(NoteMapping));
 
 // Add password service
 builder.Services.AddScoped<IPasswordService, PasswordService>();
+builder.Services.AddScoped<IRabbitMQProducer, RabbitMQProducer>();
+
+// Option 2: Using only the class
+// Correct way to register a BackgroundService
+builder.Services.AddHostedService<RabbitMQConsumer>();
+
 
 // Add UserRepository service
 builder.Services.AddScoped<IUserRepository, UserRepository>();

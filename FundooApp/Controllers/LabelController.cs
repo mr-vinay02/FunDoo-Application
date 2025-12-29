@@ -154,7 +154,6 @@ namespace FundooApp.Controllers
             else
             {
                 var user = _userRepository.GetUserById(userId);
-                _mailService.Send(user.Email, "Label Added to Note", $"Label with ID {labelId} has been successfully added to your note {noteId}.");
             }
                 
 
@@ -187,7 +186,7 @@ namespace FundooApp.Controllers
             else
             {
                 var user = _userRepository.GetUserById(userId);
-                _mailService.Send(user.Email, "Label Removed to Note",$"Label with ID {labelId} has been successfully added to your note {noteId}.");
+                
             }
 
             return NoContent();
