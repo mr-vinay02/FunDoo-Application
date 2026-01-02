@@ -1,4 +1,4 @@
-using BusinessLogicLayer.Interface;
+﻿using BusinessLogicLayer.Interface;
 using BusinessLogicLayer.JwtService;
 using BusinessLogicLayer.Mapping;
 using BusinessLogicLayer.Password;
@@ -10,51 +10,76 @@ using Data_Access_Layer.Interface;
 using Data_Access_Layer.Repository;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
 using ModelLayer;
+using Serilog;
 using System.Text;
-
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add DB context
+#region 🔹 SERILOG CONFIGURATION (MUST BE BEFORE Build)
+
+// Configure Serilog
+Log.Logger = new LoggerConfiguration()
+    .MinimumLevel.Information()
+    .WriteTo.Console()
+    .WriteTo.File(
+        path: "Logs/fundoo-log-.txt",
+        rollingInterval: RollingInterval.Day
+    )
+    .CreateLogger();
+
+// Tell ASP.NET Core to use Serilog
+builder.Host.UseSerilog();
+
+#endregion
+
+#region 🔹 DATABASE CONFIGURATION
+
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// Add Model Mapper
+#endregion
+
+#region 🔹 AUTOMAPPER
+
 builder.Services.AddAutoMapper(typeof(UserMapping));
 builder.Services.AddAutoMapper(typeof(NoteMapping));
 
-// Add password service
+#endregion
+
+#region 🔹 SERVICES
+
 builder.Services.AddScoped<IPasswordService, PasswordService>();
-builder.Services.AddScoped<IRabbitMQProducer, RabbitMQProducer>();
+builder.Services.AddScoped<IJwtService, JwtService>();
+builder.Services.AddScoped<IMailService, MailService>();
 
-// Option 2: Using only the class
-// Correct way to register a BackgroundService
-builder.Services.AddHostedService<RabbitMQConsumer>();
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<INotesService, NoteService>();
+builder.Services.AddScoped<ILabelService, LabelService>();
+builder.Services.AddScoped<ICollaboratorService, CollaboratorService>();
 
+#endregion
 
-// Add UserRepository service
+#region 🔹 REPOSITORIES
+
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<INoteRepository, NoteRepository>();
 builder.Services.AddScoped<ILabelRepository, LabelRepository>();
 builder.Services.AddScoped<ICollaboratorRepository, CollaboratorRepository>();
 
-// Add UserService 
-builder.Services.AddScoped<IUserService, UserService>();
-builder.Services.AddScoped<INotesService , NoteService>();
-builder.Services.AddScoped<ICollaboratorService, CollaboratorService>();
-builder.Services.AddScoped<ILabelService, LabelService>();
+#endregion
 
-// Add Jwt Service
+#region 🔹 RABBITMQ
 
-builder.Services.AddScoped<IJwtService , JwtService>();
-builder.Services.AddScoped<IMailService, MailService>();
+builder.Services.AddScoped<IRabbitMQProducer, RabbitMQProducer>();
+builder.Services.AddHostedService<RabbitMQConsumer>();
 
+#endregion
 
-// JWT Authentication (keep your existing config)
+#region 🔹 JWT AUTHENTICATION
+
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
     {
@@ -65,19 +90,27 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
             ValidIssuer = builder.Configuration["Jwt:Issuer"],
-            ValidAudience = builder.Configuration["Jwt:Audience"], // Fix case: "jwt" ? "Jwt"
+            ValidAudience = builder.Configuration["Jwt:Audience"],
             IssuerSigningKey = new SymmetricSecurityKey(
-                Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]!)) // Fix case: "key" ? "Key"
+                Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]!)
+            )
         };
     });
+
+#endregion
+
+#region 🔹 SWAGGER
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 
-// SINGLE SwaggerGen configuration with auth
 builder.Services.AddSwaggerGen(options =>
 {
-    options.SwaggerDoc("v1", new OpenApiInfo { Title = "My API", Version = "v1" });
+    options.SwaggerDoc("v1", new OpenApiInfo
+    {
+        Title = "Fundoo API",
+        Version = "v1"
+    });
 
     var xmlFile = $"{System.Reflection.Assembly.GetExecutingAssembly().GetName().Name}.xml";
     var xmlPath = Path.Combine(AppContext.BaseDirectory, xmlFile);
@@ -85,12 +118,12 @@ builder.Services.AddSwaggerGen(options =>
 
     options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
-        Description = "JWT Authorization header using the Bearer scheme. Enter 'Bearer' [space] and then your token.",
         Name = "Authorization",
-        In = ParameterLocation.Header,
         Type = SecuritySchemeType.Http,
         Scheme = "bearer",
-        BearerFormat = "JWT"
+        BearerFormat = "JWT",
+        In = ParameterLocation.Header,
+        Description = "Enter 'Bearer' followed by a space and JWT token"
     });
 
     options.AddSecurityRequirement(new OpenApiSecurityRequirement
@@ -98,22 +131,35 @@ builder.Services.AddSwaggerGen(options =>
         {
             new OpenApiSecurityScheme
             {
-                Reference = new OpenApiReference { Type = ReferenceType.SecurityScheme, Id = "Bearer" }
+                Reference = new OpenApiReference
+                {
+                    Type = ReferenceType.SecurityScheme,
+                    Id = "Bearer"
+                }
             },
             Array.Empty<string>()
         }
     });
 });
 
+#endregion
+
+#region 🔹 REDIS CACHE
+
 builder.Services.AddStackExchangeRedisCache(options =>
 {
-    options.Configuration = "localhost:6379"; // or your connection string
-    options.InstanceName = "MyApp_";
+    options.Configuration = "localhost:6379";
+    options.InstanceName = "FundooApp_";
 });
+
+#endregion
 
 var app = builder.Build();
 
-// CORRECT middleware order
+#region 🔹 MIDDLEWARE PIPELINE
+
+app.Logger.LogInformation("Fundoo Application started successfully");
+
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
@@ -122,10 +168,11 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.UseAuthentication();  // REQUIRED: Add this
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
 
-app.Run();
+#endregion
 
+app.Run();
